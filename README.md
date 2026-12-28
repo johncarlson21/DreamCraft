@@ -11,17 +11,6 @@ DreamCraft was built using Craft Anything from Art Craft, along side Claude Code
 
 Currently there is only a Native MacOS package, but Windows and Linux are planned. Windows and Linux will have the ability to run it in a browser and uses NodeJS
 
-<script 
-  src="https://www.paypal.com/sdk/js?client-id=BAA6fuHyWNclVz_6w6AUadRz_LuX4_rfj_LWkL-853IIkK4HnV-QqETTvAGXDp4d1KAUd82DO4tiWq6sPk&components=hosted-buttons&enable-funding=venmo&currency=USD">
-</script>
-
-<div id="paypal-container-PJK76D82CQ542"></div>
-<script>
-  paypal.HostedButtons({
-    hostedButtonId: "PJK76D82CQ542",
-  }).render("#paypal-container-PJK76D82CQ542")
-</script>
-
 ## Features:
 
   - Systems It works on:
