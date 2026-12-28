@@ -11,6 +11,12 @@ DreamCraft was built using Craft Anything from Art Craft, along side Claude Code
 
 Currently there is only a Native MacOS package, but Windows and Linux are planned. Windows and Linux will have the ability to run it in a browser and uses NodeJS
 
+## Help us keep the lights on!
+
+Please consider tipping us to keep going with this project, or if you just feel like the project deserves being paid for.
+
+[![Send Us a Tip](https://shields.io)](https://www.paypal.com/ncp/payment/PJK76D82CQ542)
+
 ## Features:
 
   - Systems It works on:
