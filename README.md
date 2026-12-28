@@ -1,3 +1,5 @@
+![DCLogo](https://github.com/johncarlson21/DreamCraft/blob/main/DreamCraftTux_Logo_New.png?raw=true)
+
 # DreamCraft
 DreamCraft is a "clone" of Dreamweaver, the Adobe Website Editing Tool.
 
