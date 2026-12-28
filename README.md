@@ -21,9 +21,16 @@ Currently there is only a Native MacOS package, but Windows and Linux are planne
   - File Pane ( just like Dreamweaver )
   - Local Files, Remote and Testing Server Capabilities
   - Light/Dark and System Theme
+  - Standard and Developer Layout
   - Syntax Highlighter
   - Error Reporting for syntax
   - Search
   - Ability to create and use Snippets
 
-  
+## Screenshots:
+
+![DCLight](https://github.com/johncarlson21/DreamCraft/blob/main/DC_Light.png?raw=true)
+
+![DCDark](https://github.com/johncarlson21/DreamCraft/blob/main/DC_Dark.png?raw=true)
+
+![EditSite](https://github.com/johncarlson21/DreamCraft/blob/main/DC_Dark_Edit_Site.png?raw=true)
