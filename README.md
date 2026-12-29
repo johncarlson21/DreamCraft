@@ -24,6 +24,7 @@ Please consider tipping us to keep going with this project, or if you just feel 
      - Windows ( requires NodeJS and runs in a browser )
      - Linux ( should run in all linux and requires NodeJS and runs in a browser. NOT TESTED YET )
   - Site Manager ( add sites just like Dreamweaver )
+  - Import from Dreamweaver site export files
   - File Pane ( just like Dreamweaver )
   - Local Files, Remote and Testing Server Capabilities
   - Light/Dark and System Theme
